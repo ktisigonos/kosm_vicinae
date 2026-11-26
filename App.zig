@@ -244,6 +244,12 @@ pub fn reload(self: App, reloader: *kosm.Reloader) !void {
     try reloader.run(&.{ "sh", "-c", "vicinae ping >/dev/null 2>&1 && exec setsid -f vicinae server --replace >/dev/null 2>&1" });
 }
 
+/// What `kosm doctor` checks: Vicinae installed, as the `vicinae` command.
+pub fn checkup(self: App) kosm.Checkup {
+    _ = self;
+    return .{ .program = .{ .command = "vicinae" } };
+}
+
 /// Writes the theme whole, then `kosm_settings` selecting it, and makes `settings` import that.
 pub fn apply(self: App, output: *kosm.Output) !void {
     const file = try output.namedFile(self.file, self.files);

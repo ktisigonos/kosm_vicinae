@@ -32,6 +32,8 @@ danger and success from the error and success roles, links from the link and vis
 theme's mode, and the opacity from the theme's `background_alpha`, so an opaque theme makes
 the launcher opaque. The font is left alone.
 
+`kosm doctor` checks that Vicinae is installed, as the `vicinae` command.
+
 ## Fields
 
 | Field | Default |
