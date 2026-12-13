@@ -69,3 +69,27 @@ the launcher opaque. The font is left alone.
 | `keybinds` | every shortcut of Vicinae's `keybinds`, its id in snake case (`action_copy_name` is `action.copy-name`); null leaves each to Vicinae |
 | `favorites`, `fallbacks` | null (Vicinae's `clipboard:history`, `files:search`); entrypoint ids |
 | `providers` | none; `.{ .id = "clipboard", .enabled = true }`; also `preferences`, `entrypoints` (`id`, `alias`, `enabled`, `shortcut`, `preferences`) and `tools` (`id`, `policy`, `preferences`), each id once |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
